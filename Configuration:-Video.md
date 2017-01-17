@@ -63,3 +63,6 @@ $context->reactions = array(
 );
 $context->condition_mode = 0;
 ```
+
+## Known Issues
+* After creating a new annotation, the edit is positioned incorrectly.  Reload the annotations to edit the newly created annotation.  
