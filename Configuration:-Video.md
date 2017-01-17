@@ -1,0 +1,65 @@
+## Installing the required Video.js version
+* Download and install the following video js library in (drupal/sites/all/libraries/video-js): https://github.com/videojs/video.js/releases/tag/v4.12.14
+* Replace the video.js file with this file https://raw.githubusercontent.com/digitalutsc/islandora_web_annotations/master/lib/js/video.js (Originally from OpenVideoAnnotation library)
+
+## Creating the context needed for Video annotations
+```
+$context = new stdClass();
+$context->disabled = FALSE; /* Edit this to true to make a default context disabled initially */
+$context->api_version = 3;
+$context->name = 'video3';
+$context->description = '';
+$context->tag = '';
+$context->conditions = array(
+  'islandora_context_condition_collection_member' => array(
+    'values' => array(
+      0 => TRUE,
+    ),
+    'options' => array(
+      'islandora_collection_membership' => array(
+        'islandora:video_collection' => 'islandora:video_collection',
+        'islandora:entity_collection' => 0,
+        'islandora:audio_collection' => 0,
+        'islandora:bookCollection' => 0,
+        'islandora:sp_disk_image_collection' => 0,
+        'islandora:newspaper_collection' => 0,
+        'islandora:compound_collection' => 0,
+        'islandora:sp_large_image_collection' => 0,
+        'islandora:sp_web_archive_collection' => 0,
+        'islandora:sp_basic_image_collection' => 0,
+        'islandora:sp_pdf_collection' => 0,
+        'ir:citationCollection' => 0,
+        'islandora:oralhistories_collection' => 0,
+        'test:co1' => 0,
+        'utsc:test' => 0,
+        'tata:test' => 0,
+      ),
+    ),
+  ),
+);
+$context->reactions = array(
+  'css_path' => array(
+    'sites/all/libraries/web-annotaions/libs/annotorious/css' => array(),
+    'sites/all/modules/islandora_web_annotations/lib' => array(
+      'sites/all/modules/islandora_web_annotations/lib/css/video-js/video-js.css' => 'sites/all/modules/islandora_web_annotations/lib/css/video-js/video-js.css',
+      'sites/all/modules/islandora_web_annotations/lib/css/annotator.min.css' => 'sites/all/modules/islandora_web_annotations/lib/css/annotator.min.css',
+      'sites/all/modules/islandora_web_annotations/lib/css/rangeslider.min.css' => 'sites/all/modules/islandora_web_annotations/lib/css/rangeslider.min.css',
+      'sites/all/modules/islandora_web_annotations/lib/css/richText-annotator.min.css' => 'sites/all/modules/islandora_web_annotations/lib/css/richText-annotator.min.css',
+      'sites/all/modules/islandora_web_annotations/lib/css/ova.css' => 'sites/all/modules/islandora_web_annotations/lib/css/ova.css',
+    ),
+  ),
+  'js_path' => array(
+    'sites/all/modules/islandora_web_annotations/lib' => array(
+      'sites/all/modules/islandora_web_annotations/lib/js/annotator-full.min.js' => 'sites/all/modules/islandora_web_annotations/lib/js/annotator-full.min.js',
+      'sites/all/modules/islandora_web_annotations/lib/js/tinymce.min.js' => 'sites/all/modules/islandora_web_annotations/lib/js/tinymce.min.js',
+      'sites/all/modules/islandora_web_annotations/lib/js/ova.js' => 'sites/all/modules/islandora_web_annotations/lib/js/ova.js',
+      'sites/all/modules/islandora_web_annotations/lib/js/richText-annotator.min.js' => 'sites/all/modules/islandora_web_annotations/lib/js/richText-annotator.min.js',
+      'sites/all/modules/islandora_web_annotations/lib/js/rangeslider.min.js' => 'sites/all/modules/islandora_web_annotations/lib/js/rangeslider.min.js',
+    ),
+    'sites/all/modules/islandora_web_annotations/js' => array(
+      'sites/all/modules/islandora_web_annotations/js/video/video.js' => 'sites/all/modules/islandora_web_annotations/js/video/video.js',
+    ),
+  ),
+);
+$context->condition_mode = 0;
+```
