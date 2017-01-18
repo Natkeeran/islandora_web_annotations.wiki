@@ -3,11 +3,10 @@
 * Replace the video.js file with this file https://raw.githubusercontent.com/digitalutsc/islandora_web_annotations/master/lib/js/video.js (Originally from OpenVideoAnnotation library)
 
 ## Creating the context needed for Video annotations
-```
-$context = new stdClass();
+```$context = new stdClass();
 $context->disabled = FALSE; /* Edit this to true to make a default context disabled initially */
 $context->api_version = 3;
-$context->name = 'video3';
+$context->name = 'video4';
 $context->description = '';
 $context->tag = '';
 $context->conditions = array(
@@ -38,9 +37,8 @@ $context->conditions = array(
   ),
 );
 $context->reactions = array(
-  'css_path' => array(
-    'sites/all/libraries/web-annotaions/libs/annotorious/css' => array(),
-    'sites/all/modules/islandora_web_annotations/lib' => array(
+  'css_module' => array(
+    'sites/all/modules/islandora_web_annotations' => array(
       'sites/all/modules/islandora_web_annotations/lib/css/video-js/video-js.css' => 'sites/all/modules/islandora_web_annotations/lib/css/video-js/video-js.css',
       'sites/all/modules/islandora_web_annotations/lib/css/annotator.min.css' => 'sites/all/modules/islandora_web_annotations/lib/css/annotator.min.css',
       'sites/all/modules/islandora_web_annotations/lib/css/rangeslider.min.css' => 'sites/all/modules/islandora_web_annotations/lib/css/rangeslider.min.css',
@@ -48,15 +46,13 @@ $context->reactions = array(
       'sites/all/modules/islandora_web_annotations/lib/css/ova.css' => 'sites/all/modules/islandora_web_annotations/lib/css/ova.css',
     ),
   ),
-  'js_path' => array(
-    'sites/all/modules/islandora_web_annotations/lib' => array(
+  'js_module' => array(
+    'sites/all/modules/islandora_web_annotations' => array(
       'sites/all/modules/islandora_web_annotations/lib/js/annotator-full.min.js' => 'sites/all/modules/islandora_web_annotations/lib/js/annotator-full.min.js',
       'sites/all/modules/islandora_web_annotations/lib/js/tinymce.min.js' => 'sites/all/modules/islandora_web_annotations/lib/js/tinymce.min.js',
       'sites/all/modules/islandora_web_annotations/lib/js/ova.js' => 'sites/all/modules/islandora_web_annotations/lib/js/ova.js',
       'sites/all/modules/islandora_web_annotations/lib/js/richText-annotator.min.js' => 'sites/all/modules/islandora_web_annotations/lib/js/richText-annotator.min.js',
       'sites/all/modules/islandora_web_annotations/lib/js/rangeslider.min.js' => 'sites/all/modules/islandora_web_annotations/lib/js/rangeslider.min.js',
-    ),
-    'sites/all/modules/islandora_web_annotations/js' => array(
       'sites/all/modules/islandora_web_annotations/js/video/video.js' => 'sites/all/modules/islandora_web_annotations/js/video/video.js',
     ),
   ),
