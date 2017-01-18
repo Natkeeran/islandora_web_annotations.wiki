@@ -3,7 +3,8 @@
 * Replace the video.js file with this file https://raw.githubusercontent.com/digitalutsc/islandora_web_annotations/master/lib/js/video.js (Originally from OpenVideoAnnotation library)
 
 ## Creating the context needed for Video annotations
-```$context = new stdClass();
+```
+$context = new stdClass();
 $context->disabled = FALSE; /* Edit this to true to make a default context disabled initially */
 $context->api_version = 3;
 $context->name = 'video4';
